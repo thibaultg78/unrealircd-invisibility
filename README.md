@@ -398,6 +398,7 @@ Currently targeted at:
 
 - UnrealIRCd 6
 - manually tested on UnrealIRCd 6.2.7
+- manually tested on new version UnrealIRCD 6.2.7.1 (no compilation or feature issue)
 - *NIX build environment
 
 Other UnrealIRCd 6.x releases may work, but API and protocol behavior should be tested rather than assumed.
